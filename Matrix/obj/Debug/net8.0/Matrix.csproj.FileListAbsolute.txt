@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\Matrix\bin\Debug\net8.0\Matrix.exe
+C:\Users\Admin\Desktop\Demos\Matrix\bin\Debug\net8.0\Matrix.deps.json
+C:\Users\Admin\Desktop\Demos\Matrix\bin\Debug\net8.0\Matrix.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\Matrix\bin\Debug\net8.0\Matrix.dll
+C:\Users\Admin\Desktop\Demos\Matrix\bin\Debug\net8.0\Matrix.pdb
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.dll
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\refint\Matrix.dll
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.pdb
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\Matrix.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\Matrix\obj\Debug\net8.0\ref\Matrix.dll

@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|c:\\users\\admin\\desktop\\demos\\magicentitycrudmvc\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|c:\\users\\admin\\desktop\\demos\\magicentitycrudmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|c:\\users\\admin\\desktop\\demos\\magicentitycrudmvc\\controllers\\dummycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|solutionrelative:controllers\\dummycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|c:\\users\\admin\\desktop\\demos\\magicentitycrudmvc\\models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|solutionrelative:models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|c:\\users\\admin\\desktop\\demos\\magicentitycrudmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E089375C-16E2-49C2-B9C0-5A95DC8E930D}|MagicEntityCRUDMVC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:03:22.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DummyController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Controllers\\DummyController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DummyController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Controllers\\DummyController.cs",
+              "RelativeToolTip": "Controllers\\DummyController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:01:39.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:57:05.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EntityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Models\\EntityDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\EntityDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\Models\\EntityDbContext.cs",
+              "RelativeToolTip": "Models\\EntityDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:56:36.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\MagicEntityCRUDMVC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T11:52:22.243Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

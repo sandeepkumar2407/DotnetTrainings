@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    @{
+        if (User.Identity.IsAuthenticated)
+        {
+            if (User.IsInRole("Admin"))
+            {
+                <h1>So you are an Admin, Congoo</h1>
+
+            }
+            else if (User.IsInRole("User"))
+            {
+                <h1>Unfortunately you are not an Admin, But that doesn't stop you to roam across the site</h1>
+            }
+        }
+        else
+        {
+            <h1>You think our security is weak?? Please Login!</h1>
+        }
+
+    }
+</div>

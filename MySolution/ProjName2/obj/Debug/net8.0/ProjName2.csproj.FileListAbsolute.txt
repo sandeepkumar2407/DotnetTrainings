@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\bin\Debug\net8.0\ProjName2.deps.json
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\bin\Debug\net8.0\ProjName2.dll
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\bin\Debug\net8.0\ProjName2.pdb
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.dll
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\refint\ProjName2.dll
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ProjName2.pdb
+C:\Users\Admin\Desktop\Demos\MySolution\ProjName2\obj\Debug\net8.0\ref\ProjName2.dll

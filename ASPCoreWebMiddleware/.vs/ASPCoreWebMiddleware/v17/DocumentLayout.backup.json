@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|c:\\users\\admin\\desktop\\demos\\aspcorewebmiddleware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|c:\\users\\admin\\desktop\\demos\\aspcorewebmiddleware\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|c:\\users\\admin\\desktop\\demos\\aspcorewebmiddleware\\middlewares\\mymiddlewareclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|solutionrelative:middlewares\\mymiddlewareclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|c:\\users\\admin\\desktop\\demos\\aspcorewebmiddleware\\aspcorewebmiddleware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|solutionrelative:aspcorewebmiddleware.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|c:\\users\\admin\\desktop\\demos\\aspcorewebmiddleware\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8A224FBD-D357-4AEF-A14F-41ABDF38E9F9}|ASPCoreWebMiddleware.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:50:06.432Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyMiddlewareClass.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Middlewares\\MyMiddlewareClass.cs",
+              "RelativeDocumentMoniker": "Middlewares\\MyMiddlewareClass.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Middlewares\\MyMiddlewareClass.cs",
+              "RelativeToolTip": "Middlewares\\MyMiddlewareClass.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:17:58.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ASPCoreWebMiddleware.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\ASPCoreWebMiddleware.csproj",
+              "RelativeDocumentMoniker": "ASPCoreWebMiddleware.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\ASPCoreWebMiddleware.csproj",
+              "RelativeToolTip": "ASPCoreWebMiddleware.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-10T06:16:08.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:40:20.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreWebMiddleware\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T04:40:00.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

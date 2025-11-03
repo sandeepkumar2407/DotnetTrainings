@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\GenericDemo\bin\Debug\net8.0\GenericDemo.exe
+C:\Users\Admin\Desktop\Demos\GenericDemo\bin\Debug\net8.0\GenericDemo.deps.json
+C:\Users\Admin\Desktop\Demos\GenericDemo\bin\Debug\net8.0\GenericDemo.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\GenericDemo\bin\Debug\net8.0\GenericDemo.dll
+C:\Users\Admin\Desktop\Demos\GenericDemo\bin\Debug\net8.0\GenericDemo.pdb
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.dll
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\refint\GenericDemo.dll
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.pdb
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\GenericDemo.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\GenericDemo\obj\Debug\net8.0\ref\GenericDemo.dll

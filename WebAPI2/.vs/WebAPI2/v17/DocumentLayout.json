@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\controllers\\weatherforecast2vcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:controllers\\weatherforecast2vcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\webapi2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:webapi2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\webapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:webapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|c:\\users\\admin\\desktop\\demos\\webapi2\\models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F9DB5D-6AA3-45ED-876C-B509390948E5}|WebAPI2.csproj|solutionrelative:models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecast2VControllercs.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\WeatherForecast2VControllercs.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecast2VControllercs.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\WeatherForecast2VControllercs.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecast2VControllercs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:36:02.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:21:38.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAAABIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:16:02.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:09:25.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T06:01:45.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T09:57:05.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:25:11.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebAPI2.http",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\WebAPI2.http",
+              "RelativeDocumentMoniker": "WebAPI2.http",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\WebAPI2.http",
+              "RelativeToolTip": "WebAPI2.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-17T09:33:32.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:08:38.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EntityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Models\\EntityDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\EntityDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\Models\\EntityDbContext.cs",
+              "RelativeToolTip": "Models\\EntityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T06:08:19.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebAPI2.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\WebAPI2.csproj",
+              "RelativeDocumentMoniker": "WebAPI2.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\WebAPI2\\WebAPI2.csproj",
+              "RelativeToolTip": "WebAPI2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T06:04:54.857Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

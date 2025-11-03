@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\lambdademo\bin\Debug\net8.0\lambdademo.exe
+C:\Users\Admin\Desktop\Demos\lambdademo\bin\Debug\net8.0\lambdademo.deps.json
+C:\Users\Admin\Desktop\Demos\lambdademo\bin\Debug\net8.0\lambdademo.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\lambdademo\bin\Debug\net8.0\lambdademo.dll
+C:\Users\Admin\Desktop\Demos\lambdademo\bin\Debug\net8.0\lambdademo.pdb
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.dll
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\refint\lambdademo.dll
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.pdb
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\lambdademo.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\lambdademo\obj\Debug\net8.0\ref\lambdademo.dll

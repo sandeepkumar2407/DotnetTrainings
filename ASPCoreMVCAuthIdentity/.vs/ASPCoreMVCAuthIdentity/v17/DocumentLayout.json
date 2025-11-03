@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\models\\identitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:models\\identitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\migrations\\20250911094451_identitydemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:migrations\\20250911094451_identitydemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|c:\\users\\admin\\desktop\\demos\\aspcoremvcauthidentity\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DBDCA7FC-4988-43A9-8450-01B7313E6D4B}|ASPCoreMVCAuthIdentity.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T10:03:33.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T09:58:59.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-11T09:55:22.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250911094451_IdentityDemo.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Migrations\\20250911094451_IdentityDemo.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250911094451_IdentityDemo.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Migrations\\20250911094451_IdentityDemo.cs",
+              "RelativeToolTip": "Migrations\\20250911094451_IdentityDemo.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:44:51.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:41:15.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T09:27:18.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IdentityContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Models\\IdentityContext.cs",
+              "RelativeDocumentMoniker": "Models\\IdentityContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPCoreMVCAuthIdentity\\Models\\IdentityContext.cs",
+              "RelativeToolTip": "Models\\IdentityContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:30:26.896Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

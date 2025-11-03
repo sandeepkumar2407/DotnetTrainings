@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\migrations\\20250909094124_empdbcodefirst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:migrations\\20250909094124_empdbcodefirst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|c:\\users\\admin\\desktop\\demos\\aspenitiycorecodefirstemp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B433775-F176-43AA-A8B1-1E4938436E7D}|ASPEnitiyCoreCodeFirstEmp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T11:56:38.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:43:28.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250909094124_EmpDBCodeFirst.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Migrations\\20250909094124_EmpDBCodeFirst.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250909094124_EmpDBCodeFirst.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Migrations\\20250909094124_EmpDBCodeFirst.cs",
+              "RelativeToolTip": "Migrations\\20250909094124_EmpDBCodeFirst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:41:24.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:09:21.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:09:13.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\EmployeeDBContext.cs",
+              "RelativeDocumentMoniker": "Models\\EmployeeDBContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\EmployeeDBContext.cs",
+              "RelativeToolTip": "Models\\EmployeeDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:03:01.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:54:24.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPEnitiyCoreCodeFirstEmp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T08:51:39.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

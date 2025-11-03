@@ -1,0 +1,21 @@
+﻿
+@{
+    ViewData["Title"] = "Demo";
+}
+
+<h1 style="color:mediumblue"><b><i>@ViewData["Com"]</i></b></h1>
+
+<h2>
+    @ViewBag.Day<br>
+</h2>
+
+<h3>
+    <ol>
+        @{
+            foreach (int i in ViewBag.numsList)
+            {
+                <li>@i</li>
+            }
+        }
+    </ol>
+</h3>

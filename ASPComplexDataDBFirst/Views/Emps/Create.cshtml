@@ -1,0 +1,81 @@
+﻿@model ASPComplexDataDBFirst.Models.Emp
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Emp</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Eid" class="control-label"></label>
+                <input asp-for="Eid" class="form-control" />
+                <span asp-validation-for="Eid" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FirstName" class="control-label"></label>
+                <input asp-for="FirstName" class="form-control" />
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LastName" class="control-label"></label>
+                <input asp-for="LastName" class="form-control" />
+                <span asp-validation-for="LastName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Doj" class="control-label"></label>
+                <input asp-for="Doj" class="form-control" />
+                <span asp-validation-for="Doj" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Dob" class="control-label"></label>
+                <input asp-for="Dob" class="form-control" />
+                <span asp-validation-for="Dob" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Sal" class="control-label"></label>
+                <input asp-for="Sal" class="form-control" />
+                <span asp-validation-for="Sal" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Comm" class="control-label"></label>
+                <input asp-for="Comm" class="form-control" />
+                <span asp-validation-for="Comm" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Mid" class="control-label"></label>
+                <select asp-for="Mid" class ="form-control" asp-items="ViewBag.Mid"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Did" class="control-label"></label>
+                <select asp-for="Did" class ="form-control" asp-items="ViewBag.Did"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Jobs" class="control-label"></label>
+                <input asp-for="Jobs" class="form-control" />
+                <span asp-validation-for="Jobs" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Gender" class="control-label"></label>
+                <input asp-for="Gender" class="form-control" />
+                <span asp-validation-for="Gender" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

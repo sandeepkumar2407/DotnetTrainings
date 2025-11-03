@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\OOP\bin\Debug\net8.0\OOP.exe
+C:\Users\Admin\Desktop\Demos\OOP\bin\Debug\net8.0\OOP.deps.json
+C:\Users\Admin\Desktop\Demos\OOP\bin\Debug\net8.0\OOP.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\OOP\bin\Debug\net8.0\OOP.dll
+C:\Users\Admin\Desktop\Demos\OOP\bin\Debug\net8.0\OOP.pdb
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.dll
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\refint\OOP.dll
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.pdb
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\OOP.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\OOP\obj\Debug\net8.0\ref\OOP.dll

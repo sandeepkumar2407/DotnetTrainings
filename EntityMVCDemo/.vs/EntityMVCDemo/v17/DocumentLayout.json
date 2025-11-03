@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\views\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:views\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\views\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:views\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\models\\employeedetailscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:models\\employeedetailscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\views\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:views\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|c:\\users\\admin\\desktop\\demos\\entitymvcdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDB114F3-F3F0-4BD9-93C5-BF1752D5A4B9}|EntityMVCDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emp\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Emp\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T10:21:54.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emp\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Emp\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T10:17:06.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emp\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Create.cshtml",
+              "RelativeToolTip": "Views\\Emp\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T10:08:14.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emp\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Details.cshtml",
+              "RelativeToolTip": "Views\\Emp\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T10:06:22.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeDetailsContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Models\\EmployeeDetailsContext.cs",
+              "RelativeDocumentMoniker": "Models\\EmployeeDetailsContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Models\\EmployeeDetailsContext.cs",
+              "RelativeToolTip": "Models\\EmployeeDetailsContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:03:59.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emp\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Views\\Emp\\Index.cshtml",
+              "RelativeToolTip": "Views\\Emp\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T09:56:57.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Controllers\\EmpController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Controllers\\EmpController.cs",
+              "RelativeToolTip": "Controllers\\EmpController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAmwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:50:43.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:45:30.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T09:36:28.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\EntityMVCDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:36:27.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

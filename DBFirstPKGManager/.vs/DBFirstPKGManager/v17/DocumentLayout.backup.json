@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|c:\\users\\admin\\desktop\\demos\\dbfirstpkgmanager\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|c:\\users\\admin\\desktop\\demos\\dbfirstpkgmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|c:\\users\\admin\\desktop\\demos\\dbfirstpkgmanager\\models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|solutionrelative:models\\entitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|c:\\users\\admin\\desktop\\demos\\dbfirstpkgmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|c:\\users\\admin\\desktop\\demos\\dbfirstpkgmanager\\dbfirstpkgmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{28708DD4-7AED-4550-8F32-9DE09BC6B1E9}|DBFirstPKGManager.csproj|solutionrelative:dbfirstpkgmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:27:58.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:25:19.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T05:09:48.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Models\\EntityDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\EntityDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\Models\\EntityDbContext.cs",
+              "RelativeToolTip": "Models\\EntityDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:05:27.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBFirstPKGManager",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\DBFirstPKGManager.csproj",
+              "RelativeDocumentMoniker": "DBFirstPKGManager.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\DBFirstPKGManager\\DBFirstPKGManager.csproj",
+              "RelativeToolTip": "DBFirstPKGManager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-09T04:37:37.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

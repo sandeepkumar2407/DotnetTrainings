@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\admincontrol\\modifyaccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\admincontrol\\modifyaccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\controllers\\admincontrolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:controllers\\admincontrolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\newauthdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\newauthdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\controllers\\empscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:controllers\\empscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\hrcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\hrcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\aspcomplexdatadbfirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:aspcomplexdatadbfirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\migrations\\20250911111928_newauthdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:migrations\\20250911111928_newauthdbmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\emps\\empmgrdto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\emps\\empmgrdto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\empmgrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\empmgrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\emps\\empdeptdto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\emps\\empdeptdto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\empdeptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\empdeptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\views\\emps\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:views\\emps\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|c:\\users\\admin\\desktop\\demos\\aspcomplexdatadbfirst\\models\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5516F46F-69C9-49ED-A2F5-F82817C3C4C1}|ASPComplexDataDBFirst.csproj|solutionrelative:models\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwEEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:03:25.807Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModifyAccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\AdminControl\\ModifyAccess.cshtml",
+              "RelativeDocumentMoniker": "Views\\AdminControl\\ModifyAccess.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\AdminControl\\ModifyAccess.cshtml",
+              "RelativeToolTip": "Views\\AdminControl\\ModifyAccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T09:28:50.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminControlController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\AdminControlController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminControlController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\AdminControlController.cs",
+              "RelativeToolTip": "Controllers\\AdminControlController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAUwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T08:45:28.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T08:42:32.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:55:31.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T03:44:38.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T11:21:40.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T03:45:27.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\EmpsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Controllers\\EmpsController.cs",
+              "RelativeToolTip": "Controllers\\EmpsController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAADwv1kAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:07:51.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewAuthDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\NewAuthDBContext.cs",
+              "RelativeDocumentMoniker": "Models\\NewAuthDBContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\NewAuthDBContext.cs",
+              "RelativeToolTip": "Models\\NewAuthDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T11:11:51.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HrContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\HrContext.cs",
+              "RelativeDocumentMoniker": "Models\\HrContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\HrContext.cs",
+              "RelativeToolTip": "Models\\HrContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwMkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:05:18.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T03:44:31.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T03:44:48.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ASPComplexDataDBFirst.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\ASPComplexDataDBFirst.csproj",
+              "RelativeDocumentMoniker": "ASPComplexDataDBFirst.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\ASPComplexDataDBFirst.csproj",
+              "RelativeToolTip": "ASPComplexDataDBFirst.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T11:20:21.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-11T11:21:28.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250911111928_NewAuthDBMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Migrations\\20250911111928_NewAuthDBMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250911111928_NewAuthDBMigration.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Migrations\\20250911111928_NewAuthDBMigration.cs",
+              "RelativeToolTip": "Migrations\\20250911111928_NewAuthDBMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T11:19:28.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmpMgrDTO.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\EmpMgrDTO.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emps\\EmpMgrDTO.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\EmpMgrDTO.cshtml",
+              "RelativeToolTip": "Views\\Emps\\EmpMgrDTO.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T09:06:38.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmpDeptDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\EmpDeptDTO.cs",
+              "RelativeDocumentMoniker": "Models\\EmpDeptDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\EmpDeptDTO.cs",
+              "RelativeToolTip": "Models\\EmpDeptDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:49:31.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Emp.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\Emp.cs",
+              "RelativeDocumentMoniker": "Models\\Emp.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\Emp.cs",
+              "RelativeToolTip": "Models\\Emp.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:06:33.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emps\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\Create.cshtml",
+              "RelativeToolTip": "Views\\Emps\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAIBZwDMAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T06:13:24.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmpDeptDTO.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\EmpDeptDTO.cshtml",
+              "RelativeDocumentMoniker": "Views\\Emps\\EmpDeptDTO.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Views\\Emps\\EmpDeptDTO.cshtml",
+              "RelativeToolTip": "Views\\Emps\\EmpDeptDTO.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T08:54:56.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T05:58:08.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmpMgrDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\EmpMgrDTO.cs",
+              "RelativeDocumentMoniker": "Models\\EmpMgrDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\EmpMgrDTO.cs",
+              "RelativeToolTip": "Models\\EmpMgrDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:58:18.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Dept.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\Dept.cs",
+              "RelativeDocumentMoniker": "Models\\Dept.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\Dept.cs",
+              "RelativeToolTip": "Models\\Dept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:51:15.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "A.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\A.cs",
+              "RelativeDocumentMoniker": "Models\\A.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\ASPComplexDataDBFirst\\Models\\A.cs",
+              "RelativeToolTip": "Models\\A.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:02:50.012Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

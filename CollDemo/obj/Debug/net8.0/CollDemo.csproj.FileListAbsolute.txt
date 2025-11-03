@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\CollDemo\bin\Debug\net8.0\CollDemo.exe
+C:\Users\Admin\Desktop\Demos\CollDemo\bin\Debug\net8.0\CollDemo.deps.json
+C:\Users\Admin\Desktop\Demos\CollDemo\bin\Debug\net8.0\CollDemo.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\CollDemo\bin\Debug\net8.0\CollDemo.dll
+C:\Users\Admin\Desktop\Demos\CollDemo\bin\Debug\net8.0\CollDemo.pdb
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.dll
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\refint\CollDemo.dll
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.pdb
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\CollDemo.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\CollDemo\obj\Debug\net8.0\ref\CollDemo.dll

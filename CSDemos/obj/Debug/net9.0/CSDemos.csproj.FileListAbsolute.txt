@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\CSDemos\bin\Debug\net9.0\CSDemos.exe
+C:\Users\Admin\Desktop\Demos\CSDemos\bin\Debug\net9.0\CSDemos.deps.json
+C:\Users\Admin\Desktop\Demos\CSDemos\bin\Debug\net9.0\CSDemos.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\CSDemos\bin\Debug\net9.0\CSDemos.dll
+C:\Users\Admin\Desktop\Demos\CSDemos\bin\Debug\net9.0\CSDemos.pdb
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.dll
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\refint\CSDemos.dll
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.pdb
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\CSDemos.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\CSDemos\obj\Debug\net9.0\ref\CSDemos.dll

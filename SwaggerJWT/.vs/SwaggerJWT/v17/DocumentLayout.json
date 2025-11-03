@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\controllers\\jwtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:controllers\\jwtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\makeadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\makeadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|c:\\users\\admin\\desktop\\demos\\swaggerjwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5DFDC51C-5B40-4EBC-B1BB-D08DE3AB4168}|SwaggerJWT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T09:55:07.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JWTController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Controllers\\JWTController.cs",
+              "RelativeDocumentMoniker": "Controllers\\JWTController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Controllers\\JWTController.cs",
+              "RelativeToolTip": "Controllers\\JWTController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAQwLEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:57:11.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Models\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\UserDTO.cs",
+              "RelativeToolTip": "Models\\UserDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:00:03.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:59:40.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:56:58.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Models\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\LoginDTO.cs",
+              "RelativeToolTip": "Models\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:59:51.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:59:56.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserProfileDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\UserProfileDTO.cs",
+              "RelativeDocumentMoniker": "Models\\UserProfileDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\UserProfileDTO.cs",
+              "RelativeToolTip": "Models\\UserProfileDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:00:08.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MakeAdminDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\MakeAdminDTO.cs",
+              "RelativeDocumentMoniker": "Models\\MakeAdminDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\Models\\MakeAdminDTO.cs",
+              "RelativeToolTip": "Models\\MakeAdminDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:59:44.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Demos\\SwaggerJWT\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T03:55:59.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

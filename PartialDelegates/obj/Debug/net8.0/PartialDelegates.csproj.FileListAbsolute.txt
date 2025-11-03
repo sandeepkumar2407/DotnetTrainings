@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\PartialDelegates\bin\Debug\net8.0\PartialDelegates.exe
+C:\Users\Admin\Desktop\Demos\PartialDelegates\bin\Debug\net8.0\PartialDelegates.deps.json
+C:\Users\Admin\Desktop\Demos\PartialDelegates\bin\Debug\net8.0\PartialDelegates.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\PartialDelegates\bin\Debug\net8.0\PartialDelegates.dll
+C:\Users\Admin\Desktop\Demos\PartialDelegates\bin\Debug\net8.0\PartialDelegates.pdb
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.dll
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\refint\PartialDelegates.dll
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.pdb
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\PartialDelegates.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\PartialDelegates\obj\Debug\net8.0\ref\PartialDelegates.dll

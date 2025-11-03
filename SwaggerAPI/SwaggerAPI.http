@@ -1,0 +1,6 @@
+@SwaggerAPI_HostAddress = http://localhost:5073
+
+GET {{SwaggerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

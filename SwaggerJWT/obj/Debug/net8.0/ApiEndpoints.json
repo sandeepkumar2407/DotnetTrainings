@@ -1,0 +1,101 @@
+[
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "AuthorizeAdmin",
+    "RelativePath": "api/JWT/AuthorizeAdmin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "AuthorizeAuthenticatedUsers",
+    "RelativePath": "api/JWT/AuthorizeAuthenticatedUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "Login",
+    "RelativePath": "api/JWT/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDTO",
+        "Type": "SwaggerJWT.Models.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "MakeAdmin",
+    "RelativePath": "api/JWT/MakeAdmin",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "makeAdminDTO",
+        "Type": "SwaggerJWT.Models.MakeAdminDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "Register",
+    "RelativePath": "api/JWT/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userDTO",
+        "Type": "SwaggerJWT.Models.UserDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.JWTController",
+    "Method": "TestToken",
+    "RelativePath": "api/JWT/TestToken",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SwaggerJWT.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SwaggerJWT.WeatherForecast, SwaggerJWT, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

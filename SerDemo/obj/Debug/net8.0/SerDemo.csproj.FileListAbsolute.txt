@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Demos\SerDemo\bin\Debug\net8.0\SerDemo.exe
+C:\Users\Admin\Desktop\Demos\SerDemo\bin\Debug\net8.0\SerDemo.deps.json
+C:\Users\Admin\Desktop\Demos\SerDemo\bin\Debug\net8.0\SerDemo.runtimeconfig.json
+C:\Users\Admin\Desktop\Demos\SerDemo\bin\Debug\net8.0\SerDemo.dll
+C:\Users\Admin\Desktop\Demos\SerDemo\bin\Debug\net8.0\SerDemo.pdb
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.dll
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\refint\SerDemo.dll
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.pdb
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\SerDemo.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Demos\SerDemo\obj\Debug\net8.0\ref\SerDemo.dll
